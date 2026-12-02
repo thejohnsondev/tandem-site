@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Tandem</title>
+<meta name="description" content="Tandem is a shared task, shopping and plans app for two people, mirrored into Google Tasks and Google Calendar.">
+<style>
+:root {
+  --bg: #EFEEEA; --surface: #FFFFFF; --surface2: #F4F3EF; --ink: #161616; --ink2: #595954;
+  --line: #EAEAE6; --red: #C8191F; --blue: #1D4FA0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121211; --surface: #1E1E1C; --surface2: #282826; --ink: #F2F1ED; --ink2: #A6A59F;
+    --line: #2E2E2B; --red: #FF6B6B; --blue: #8DB0F5;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Roboto Flex", Roboto, "Segoe UI", sans-serif;
+}
+main { max-width: 640px; margin: 0 auto; padding: 32px 16px 48px; }
+.sheet {
+  background: var(--surface); border-radius: 6px 6px 22px 22px; padding: 40px 24px 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .12);
+  background-image: radial-gradient(circle at 7px 7px, var(--bg) 3px, transparent 3.5px);
+  background-size: 14px 14px; background-repeat: repeat-x; background-position: 0 0;
+}
+.kicker { margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
+h1 { margin: 8px 0 4px; font-size: 34px; line-height: 41px; font-weight: 700; letter-spacing: -.02em; }
+.lede { margin: 0 0 8px; color: var(--ink2); }
+h2 { margin: 32px 0 8px; font-size: 22px; line-height: 28px; font-weight: 600; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--blue); }
+a:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; border-radius: 4px; }
+.pill {
+  display: inline-block; margin-top: 8px; padding: 12px 20px; border-radius: 999px;
+  background: var(--surface2); color: var(--ink); font-weight: 600; text-decoration: none;
+}
+footer { margin-top: 24px; padding: 0 8px; font-size: 13px; line-height: 18px; color: var(--ink2); }
+footer a { color: var(--ink2); }
+</style>
+</head>
+<body>
+<main>
+  <article class="sheet">
+    <p class="kicker">Two people, one household</p>
+    <h1>Tandem</h1>
+    <p class="lede">Shared tasks, shopping and plans for two, on Android and iPhone.</p>
+
+    <h2>What it is</h2>
+    <p>Tandem is a task, shopping and plans app with its own database and instant sync between two phones. Everything is organised into spaces. A space is private, or shared with equal rights for everyone in it.</p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Add a task with a day, a time and a reminder in a few taps.</li>
+      <li>Keep a shared shopping list and shared plans that both phones see at once.</li>
+      <li>Mirror every space into each member's own Google Tasks and Google Calendar, so Google stays the place where the day is seen.</li>
+      <li>Show your device calendar events beside your tasks in Today and Upcoming.</li>
+      <li>Work offline, then merge both phones' edits when they reconnect.</li>
+    </ul>
+
+    <h2>Your data</h2>
+    <p>Tandem asks for the least it needs. The <a href="privacy.html">privacy page</a> lists exactly what is stored, which Google permissions are used, and how to have your data deleted.</p>
+    <a class="pill" href="privacy.html">Read the privacy page</a>
+  </article>
+  <footer>
+    <a href="privacy.html">Privacy</a> &middot; Tandem is a private project for a household and is not affiliated with Google.
+  </footer>
+</main>
+</body>
+</html>
