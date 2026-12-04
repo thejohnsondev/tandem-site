@@ -35,7 +35,7 @@ h1 { margin: 8px 0 4px; font-size: 34px; line-height: 41px; font-weight: 700; le
 .lede { margin: 0 0 8px; color: var(--ink2); }
 h2 { margin: 32px 0 8px; font-size: 22px; line-height: 28px; font-weight: 600; }
 p { margin: 0 0 12px; }
-ul { margin: 0 0 12px; padding-left: 22px; }
+ul, ol { margin: 0 0 12px; padding-left: 22px; }
 li { margin-bottom: 6px; }
 a { color: var(--blue); }
 a:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; border-radius: 4px; }
@@ -50,7 +50,7 @@ footer a { color: var(--ink2); }
   <article class="sheet">
     <p class="kicker">Privacy</p>
     <h1>What Tandem stores</h1>
-    <p class="lede">Tandem is a task app for two people. This page lists what it keeps about you and why. Last updated 2 December 2026.</p>
+    <p class="lede">Tandem is a task app for two people. This page lists what it keeps about you and why. Last updated 3 December 2026.</p>
 
     <h2 id="account">Sign-in: Firebase Authentication</h2>
     <p>You sign in with your Google account through Firebase Authentication. Tandem keeps the account id Firebase assigns, your name, your e-mail address and your profile photo link. People you share a space with can see your name and photo.</p>
@@ -63,7 +63,7 @@ footer a { color: var(--ink2); }
     <h2 id="deleted">What deleting means</h2>
     <ul>
       <li>Deleting a task, shopping item, space or section does not remove it from Firestore. It marks it as deleted (a tombstone with a deletion time), which is how the deletion reaches your other phones and the other members.</li>
-      <li>Deleted tasks and shopping items can be restored from the Recently deleted screen for 30 days. After 30 days Tandem clears them from the database on your phone only. They stay in Firestore, marked as deleted, until an erasure request is processed (see below).</li>
+      <li>Deleted tasks and shopping items can be restored from the Recently deleted screen for 30 days. After 30 days Tandem clears them from the database on your phone only. They stay in Firestore, marked as deleted, until you delete your account (see <a href="#delete-account">Delete your account</a>).</li>
       <li>Deleted spaces and sections are marked as deleted in the same way but have no Recently deleted restore.</li>
     </ul>
 
@@ -84,8 +84,26 @@ footer a { color: var(--ink2); }
       <li><strong>Disconnect Google.</strong> Unlinking Google in Tandem's settings revokes the token with Google and deletes the stored copy. The task lists and calendars already created in your Google account stay there, and you can delete them in Google Tasks and Google Calendar.</li>
       <li><strong>Revoke access.</strong> You can also remove Tandem at any time at <code>myaccount.google.com/permissions</code>.</li>
       <li><strong>Leave or delete a space.</strong> Leaving a shared space removes you from it, and Tandem deletes your Google task list and calendar for that space. When a space's creator deletes the space, this happens for every member.</li>
-      <li><strong>Delete everything.</strong> There is no in-app account deletion. Erasure is manual: send a request to the contact address below from the e-mail address you signed in with, and your account and all of its data are erased from Firebase once the request is confirmed.</li>
+      <li><strong>Delete everything.</strong> Delete your account in the app: Settings &gt; Account &gt; Delete account. See <a href="#delete-account">Delete your account</a> below, which also says how to ask by e-mail if you no longer have the app.</li>
     </ul>
+
+    <h2 id="delete-account">Delete your account</h2>
+    <p><strong>In the app</strong> (Android or iPhone), while signed in:</p>
+    <ol>
+      <li>Open Settings (Spaces, then the settings button).</li>
+      <li>Under Account, tap Delete account.</li>
+      <li>Read what will be deleted, type DELETE and tap Delete account. If you signed in a while ago, Tandem asks you to sign in with Google once more to confirm it is you.</li>
+    </ol>
+    <p>What happens:</p>
+    <ul>
+      <li>Spaces only you are in, including your Inbox, are deleted from Firestore with their tasks, shopping items and sections. No deleted-item record of them is kept.</li>
+      <li>You leave the spaces you share with others. Those spaces, and the tasks in them, stay for the other members, without your name or photo.</li>
+      <li>If you connected Google, the task lists and calendars Tandem created in your Google account are deleted, Tandem's access is revoked with Google, and the stored token is deleted.</li>
+      <li>The invites you created or used, your settings, your FCM tokens and your Firebase Authentication account are deleted.</li>
+      <li>The app signs out, clears the copy on your phone and starts again from the welcome screen.</li>
+    </ul>
+    <p>This cannot be undone. Signing in again with the same Google account later starts a new, empty account.</p>
+    <p><strong>Without the app:</strong> send an e-mail to <a href="mailto:doboshdev@gmail.com?subject=Delete%20my%20Tandem%20account">doboshdev@gmail.com</a> from the Google address you signed in with, asking to delete your Tandem account. The same data as above is then deleted, and you get a reply when it is done.</p>
 
     <h2 id="contact">Contact</h2>
     <p>Contact: <a href="mailto:doboshdev@gmail.com">doboshdev@gmail.com</a></p>
